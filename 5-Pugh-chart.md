@@ -5,6 +5,6 @@
 |Probablity|03|+|+|+| |Datum |
 |Use of standard parts|06|++|+|++|  |Datum|
 |cost|08|++|++|++|++|Datum|
-|Score(+)|
-|Score(-)|
-|Total|
+|Score(+)|37|57|53|32|  |Datum|
+|Score(-)|16|00|00|00|  |Datum|
+|Total|25|57|53|32|  |Datum|
